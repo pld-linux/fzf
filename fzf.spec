@@ -1,28 +1,28 @@
 # TODO:
 # - package vendored modules
 
-%define		fzfrev		c7bf2b8
-%define		fzfvimrev	023de3c
+%define		fzfrev		96b2a98
+%define		fzfvimrev	fe5f1fd
 %define		fzfgitrev	57ef995
-%define		vendor_version	0.74.2
+%define		vendor_version	0.76.0
 
 Summary:	A command-line fuzzy finder written in Go
 Name:		fzf
-Version:	0.75.0
+Version:	0.76.0
 Release:	1
 License:	MIT
 Group:		Applications/Shells
 #Source0Download: https://github.com/junegunn/fzf/releases
 Source0:	https://github.com/junegunn/fzf/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	3957a6e0029dcf7b343876107c069b4b
+# Source0-md5:	522f102ede8b26d2fb322c434a89bb4f
 # cd fzf-%{version}
 # go mod vendor
 # cd ..
 # tar cJf fzf-vendor-%{version}.tar.xz fzf-%{version}/vendor
 Source1:	%{name}-vendor-%{vendor_version}.tar.xz
-# Source1-md5:	d2c0caed6d4a4337907fcc42154fa722
+# Source1-md5:	4a9eb9bf4523ae842e4fb3577410579a
 Source2:	https://github.com/junegunn/fzf.vim/archive/%{fzfvimrev}/fzf.vim-%{fzfvimrev}.tar.gz
-# Source2-md5:	eb104f118b72639e886f02f4c78c924a
+# Source2-md5:	9b7e17bb712502b7b79ec6e3e64eebde
 Source3:	https://github.com/junegunn/fzf-git.sh/archive/%{fzfgitrev}/fzf-git.sh-%{fzfgitrev}.tar.gz
 # Source3-md5:	a8822f506cc345f797bb111650c33a27
 Patch0:		install.patch
