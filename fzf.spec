@@ -1,20 +1,20 @@
 # TODO:
 # - package vendored modules
 
-%define		fzfrev		96b2a98
+%define		fzfrev		d93e5f5
 %define		fzfvimrev	fe5f1fd
 %define		fzfgitrev	57ef995
 %define		vendor_version	0.76.0
 
 Summary:	A command-line fuzzy finder written in Go
 Name:		fzf
-Version:	0.76.0
+Version:	0.77.0
 Release:	1
 License:	MIT
 Group:		Applications/Shells
 #Source0Download: https://github.com/junegunn/fzf/releases
 Source0:	https://github.com/junegunn/fzf/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	522f102ede8b26d2fb322c434a89bb4f
+# Source0-md5:	a499d4cdfbc920d6262b6b6a22d30dba
 # cd fzf-%{version}
 # go mod vendor
 # cd ..
